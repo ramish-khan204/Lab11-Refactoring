@@ -1,0 +1,14 @@
+$ javac FineCalculator.java Main.java Verification.java
+$ java Main
+Fine for 3 days: 0.0
+Fine for 5 days: 0.0
+Fine for 6 days: 0.5
+Fine for 10 days: 2.5
+Fine for 50 days: 20.0
+$ java Verification
+PASS: 3 days
+PASS: 5 days
+PASS: 6 days
+PASS: 10 days
+PASS: 50 days
+All 5 manual verification checks passed.
